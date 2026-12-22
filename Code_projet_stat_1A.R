@@ -6,7 +6,7 @@ df <- aws.s3::s3read_using(
   object = "s3://manonlemaire/diffusion/projet/stu_qqq.rds",
   bucket = "manonlemaire",
   opts = list(region = "")
-)   
+)
 
 library(dplyr)
 
